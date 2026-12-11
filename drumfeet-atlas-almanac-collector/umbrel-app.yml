@@ -4,7 +4,7 @@ name: Atlas Almanac Collector
 tagline: Collect and publish data for Atlas Almanac
 icon: https://raw.githubusercontent.com/drumfeet/drumbitslab-umbrel-store/main/drumfeet-atlas-almanac-collector/icon.svg
 category: Utilities
-version: "0.5.20"
+version: "0.5.21"
 port: 3221
 description: >-
   Requires an AMD64 Umbrel device.
@@ -20,10 +20,10 @@ repo: https://github.com/drumfeet/atlas-almanac-collector
 support: https://github.com/drumfeet/atlas-almanac-collector/issues
 gallery: []
 releaseNotes: >-
-  Cloudflare Tunnel 2026.11.2 fixes an Access policy bypass and limits
-  the debug endpoints on the connector's metrics server.
+  Updates Node.js to 22.24.0 with the December security fixes.
+  Recovers transient R2 archive failures from saved captures.
   Release notes
-  https://github.com/drumfeet/drumbitslab-umbrel-store/blob/main/docs/releases/2026-11-27-atlas-0.5.20.md
+  https://github.com/drumfeet/drumbitslab-umbrel-store/blob/main/docs/releases/2026-12-11-atlas-0.5.21.md
 dependencies: []
 path: ""
 defaultUsername: ""
