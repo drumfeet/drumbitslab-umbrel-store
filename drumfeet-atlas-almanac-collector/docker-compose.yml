@@ -4,7 +4,7 @@ services:
       APP_HOST: drumfeet-atlas-almanac-collector_web_1
       APP_PORT: 3220
   data_init:
-    image: ghcr.io/drumfeet/atlas-almanac-collector:0.5.21@sha256:75b6856ace2a3e5f442c7d61063ed764c48ac25c4ffb4800724142923729539e
+    image: ghcr.io/drumfeet/atlas-almanac-collector:0.5.22@sha256:4a2a1cd9e2fb6c4db1288112f96390f6ccefbda2b2761d260a80b3743d7714f3
     user: "0:0"
     restart: "no"
     entrypoint: ["sh", "-c", "chown 1000:1000 /data && chmod 700 /data"]
@@ -15,7 +15,7 @@ services:
     cap_add: [CHOWN, FOWNER, DAC_OVERRIDE]
     security_opt: [no-new-privileges:true]
   web:
-    image: ghcr.io/drumfeet/atlas-almanac-collector:0.5.21@sha256:75b6856ace2a3e5f442c7d61063ed764c48ac25c4ffb4800724142923729539e
+    image: ghcr.io/drumfeet/atlas-almanac-collector:0.5.22@sha256:4a2a1cd9e2fb6c4db1288112f96390f6ccefbda2b2761d260a80b3743d7714f3
     depends_on:
       data_init:
         condition: service_completed_successfully
