@@ -4,7 +4,7 @@ name: Atlas Almanac Collector
 tagline: Collect and publish data for Atlas Almanac
 icon: https://raw.githubusercontent.com/drumfeet/drumbitslab-umbrel-store/main/drumfeet-atlas-almanac-collector/icon.svg
 category: Utilities
-version: "0.5.22"
+version: "0.5.23"
 port: 3221
 description: >-
   Requires an AMD64 Umbrel device.
@@ -20,10 +20,11 @@ repo: https://github.com/drumfeet/atlas-almanac-collector
 support: https://github.com/drumfeet/atlas-almanac-collector/issues
 gallery: []
 releaseNotes: >-
-  Checks PSEye closing dates against Phisix when the stock directory omits its timestamp.
-  Adds one manual retry for a failed fetch before publication on the same day.
+  Checks PSEye closing dates and prices before refreshing the full stock directory.
+  If pages disagree after market close, the scheduled run waits and checks again automatically.
+  Keeps the existing manual retry available if those checks run out.
   Release notes
-  https://github.com/drumfeet/drumbitslab-umbrel-store/blob/main/docs/releases/2026-12-15-atlas-0.5.22.md
+  https://github.com/drumfeet/drumbitslab-umbrel-store/blob/main/docs/releases/2026-12-16-atlas-0.5.23.md
 dependencies: []
 path: ""
 defaultUsername: ""
