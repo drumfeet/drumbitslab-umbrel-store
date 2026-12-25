@@ -4,7 +4,7 @@ name: Atlas Almanac Collector
 tagline: Collect and publish data for Atlas Almanac
 icon: https://raw.githubusercontent.com/drumfeet/drumbitslab-umbrel-store/main/drumfeet-atlas-almanac-collector/icon.svg
 category: Utilities
-version: "0.5.24"
+version: "0.5.25"
 port: 3221
 description: >-
   Requires an AMD64 Umbrel device.
@@ -20,11 +20,11 @@ repo: https://github.com/drumfeet/atlas-almanac-collector
 support: https://github.com/drumfeet/atlas-almanac-collector/issues
 gallery: []
 releaseNotes: >-
-  Shows stocks with no trades separately from delayed or missing prices.
-  Keeps the previous close visible and hides stale turnover.
-  Flags differences between Phisix and PSEye in the dashboard.
+  The Collector now gets ticker symbols, their order, and Attention and Invalidation levels from Atlas.
+  Updates to the Atlas watchlist apply to daily Telegram and Viber reports without a separate Collector edit or restart.
+  Existing reporting preferences and schedules are preserved.
   Release notes
-  https://github.com/drumfeet/drumbitslab-umbrel-store/blob/main/docs/releases/2026-12-23-atlas-0.5.24.md
+  https://github.com/drumfeet/drumbitslab-umbrel-store/blob/main/docs/releases/2026-12-25-atlas-0.5.25.md
 dependencies: []
 path: ""
 defaultUsername: ""
