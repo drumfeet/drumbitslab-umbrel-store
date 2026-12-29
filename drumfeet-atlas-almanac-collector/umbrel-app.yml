@@ -4,7 +4,7 @@ name: Atlas Almanac Collector
 tagline: Collect and publish data for Atlas Almanac
 icon: https://raw.githubusercontent.com/drumfeet/drumbitslab-umbrel-store/main/drumfeet-atlas-almanac-collector/icon.svg
 category: Utilities
-version: "0.5.27"
+version: "0.5.28"
 port: 3221
 description: >-
   Requires an AMD64 Umbrel device.
@@ -20,11 +20,11 @@ repo: https://github.com/drumfeet/atlas-almanac-collector
 support: https://github.com/drumfeet/atlas-almanac-collector/issues
 gallery: []
 releaseNotes: >-
-  After midnight in Manila, retrying a failed PSEye fetch keeps the validated Phisix close from the original run.
-  If PSEye stays unavailable after automatic retries, Collector can send the daily Telegram and Viber watchlist using validated Phisix prices.
-  The report marks missing PSEye figures as unavailable. The website keeps its last complete market snapshot.
+  Collector skips weekends and listed Philippine Stock Exchange holidays.
+  On trading days it fetches Phisix quotes at 07:50 UTC and starts PSEye and dividend collection at 08:30 UTC.
+  Automatic retries and the Phisix fallback remain available.
   Release notes
-  https://github.com/drumfeet/drumbitslab-umbrel-store/blob/main/docs/releases/2026-12-28-atlas-0.5.27.md
+  https://github.com/drumfeet/drumbitslab-umbrel-store/blob/main/docs/releases/2026-12-29-atlas-0.5.28.md
 dependencies: []
 path: ""
 defaultUsername: ""
